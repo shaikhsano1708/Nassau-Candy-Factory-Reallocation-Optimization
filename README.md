@@ -271,8 +271,7 @@ jupyter notebook Nassau_Candy_Project_2.ipynb
 DOS
 
 ```
-streamlit run "app (3).py"
-
+py -m streamlit run "app (3).py"
 ```
 
 Your default browser will open at `http://localhost:8501`. Make sure `Nassau Candy Distributor Project 2.csv` remains in the same folder as `app (3).py` (or upload it directly in the app if no CSV is detected).
